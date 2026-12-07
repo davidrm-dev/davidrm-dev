@@ -23,13 +23,14 @@ Backend, bases de datos y ganas de aprender bien las cosas.
 
 ## 🖥️ Mi actividad reciente
 <!--RECENT_ACTIVITY:start-->
-1. 💪 Opened PR [#1](undefined) in [davidrm-dev/chibchascript](https://github.com/davidrm-dev/chibchascript)<br>
-2. ⬆️ Pushed undefined commit(s) to [davidrm-dev/davidrm-dev.github.io](https://github.com/davidrm-dev/davidrm-dev.github.io)<br>
-3. ⬆️ Pushed undefined commit(s) to [davidrm-dev/davidrm-dev.github.io](https://github.com/davidrm-dev/davidrm-dev.github.io)<br>
-4. ⬆️ Pushed undefined commit(s) to [davidrm-dev/davidrm-dev.github.io](https://github.com/davidrm-dev/davidrm-dev.github.io)<br>
+1. ⬆️ Pushed undefined commit(s) to [davidrm-dev/chibchascript](https://github.com/davidrm-dev/chibchascript)<br>
+2. ⬆️ Pushed undefined commit(s) to [davidrm-dev/chibchascript](https://github.com/davidrm-dev/chibchascript)<br>
+3. ⬆️ Pushed undefined commit(s) to [davidrm-dev/chibchascript](https://github.com/davidrm-dev/chibchascript)<br>
+4. 💪 Opened PR [#1](undefined) in [davidrm-dev/chibchascript](https://github.com/davidrm-dev/chibchascript)<br>
+5. ⬆️ Pushed undefined commit(s) to [davidrm-dev/davidrm-dev.github.io](https://github.com/davidrm-dev/davidrm-dev.github.io)<br>
 <!--RECENT_ACTIVITY:end-->
 <!--RECENT_ACTIVITY:last_update-->
-Last Updated: Monday, December 7th, 2026, 3:40:53 AM
+Last Updated: Monday, December 7th, 2026, 2:34:22 PM
 <!--RECENT_ACTIVITY:last_update_end-->
 
 ## 🛠️ Tech stack
